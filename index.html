@@ -19,7 +19,9 @@
 body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;line-height:1.7}
 main{max-width:760px;margin:0 auto;padding:32px 20px 48px}
 h1{font-size:22px;font-weight:500;margin:0 0 8px}
-p.lead{color:var(--sub);margin:0 0 24px;font-size:15px}
+p.lead{color:var(--sub);margin:0 0 12px;font-size:15px}
+p.lead:last-of-type{margin-bottom:24px}
+p.lead a{color:var(--accent)}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 12px}
 .card{background:var(--panel);border-radius:8px;padding:12px 16px}
 .card .l,.card .s{font-size:13px;color:var(--sub)}
@@ -56,7 +58,8 @@ section.about a{color:var(--accent)}
 <body>
 <main>
 <h1>風の粒子は、止まったデータの上を1区間ずつ進む</h1>
-<p class="lead">灰色の矢印は12:00の1時点の風で、最後まで動きません。粒子は足元の矢印に従って1フレームに1区間ずつ進み、通ったあとに線を残します。</p>
+<p class="lead"><a href="https://earth.nullschool.net/">earth</a> のような風の地図では、無数の線が流れ続けていて、何時間分もの風の動きを再生しているように見えます。けれども、使っている風のデータはある1時点の1枚だけです。</p>
+<p class="lead">下の図の灰色の矢印が、その1枚（12:00の各地点の風の向きと強さ）で、最後まで動きません。動いているのは「粒子」と呼ばれる見えない点です。粒子は足元の矢印が指す方向へ、1フレームごとに短い1区間ずつ進み、通った跡を線として残します。スライダーで粒子1個の動きを確かめてから、粒子の数を増やすと、線の集まりが風の地図になっていく様子を見られます。</p>
 
 <div class="cards">
   <div class="card"><div class="l">データの時刻</div><div class="v">12:00</div><div class="s">ずっと固定</div></div>
